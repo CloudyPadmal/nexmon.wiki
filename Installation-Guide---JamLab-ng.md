@@ -1,6 +1,6 @@
 # Setting up Raspberry Pi kernel
 
-We are going to use kernel version **5.4** and to do that, we will have to downgrade the built-in kernel version comes with a freshly installed Raspberry Pi setup.
+We are going to use kernel version **5.4** and to do that, we will have to downgrade the built-in kernel version that comes with a freshly installed Raspberry Pi setup.
 
 ```
 sudo apt-get install rpi-update
@@ -125,7 +125,7 @@ make install-firmware
 cd ../../../../utilities/nexutil/
 ```
 ```
-make && make install.
+make && make install
 ```
 ### Optional
 remove wpa_supplicant for better control over the WiFi interface: `apt-get remove wpasupplicant`.
