@@ -30,7 +30,7 @@ The official nexmon [repository](https://github.com/seemoo-lab/nexmon) might not
 
 Clone official nexmon repository as the first step. Then set rcatolino fork as a remote. Now merge rcatolino master branch into official nexmon master branch
 ```
-sudo apt-get update apt-get upgrade
+sudo apt-get update && sudo apt-get upgrade
 ```
 ```
 sudo apt install raspberrypi-kernel-headers git libgmp3-dev gawk qpdf bison flex make autoconf libtool
