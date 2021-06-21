@@ -28,7 +28,7 @@ reboot
 
 The official nexmon [repository](https://github.com/seemoo-lab/nexmon) might not support 5.4 kernel version. However, a fork at [rcarolino](https://github.com/rcatolino/nexmon) has the installation for kernel 5.4 version.
 
-Clone official nexmon repository as the first step. Then set rcatolino fork as a remote. Now merge rcatolino master branch into official nexmon master branch
+Clone official nexmon repository as the first step. Then set rcatolino fork as a remote. Now merge rcatolino [master branch](https://github.com/rcatolino/nexmon/tree/9bc97435f654e91ce0e6bc3dea9e3c7b0af86580) into official nexmon master branch
 ```
 sudo apt-get update && sudo apt-get upgrade
 ```
